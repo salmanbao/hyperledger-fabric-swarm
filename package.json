@@ -6,14 +6,13 @@
     "url": "https://github.com/blockchainvn/hyperledger-fabric-swarm.git"
   },
   "scripts": {
-    "start": "./run.sh",
-    "start-solo": "./run-solo.sh",
+    "start": "node init && ./run.sh",
+    "start-solo": "node init && ./run-solo.sh",
     "stop": "./stop.sh",
-    "build-tools": "./build.sh",
+    "build-tools": "node init && ./build.sh",
     "genConfig": "go run genConfig/*.go",
     "genArtifacts": "./generateArtifacts.sh",
-    "portainer":
-      "docker run -d -p 9000:9000 --restart always -v /var/run/docker.sock:/var/run/docker.sock -v /tmp/portainer:/data portainer/portainer"
+    "portainer": "docker run -d -p 9000:9000 --restart always -v /var/run/docker.sock:/var/run/docker.sock -v /tmp/portainer:/data portainer/portainer"
   },
   "engines": {
     "node": ">=8.0.0",
